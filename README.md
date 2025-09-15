@@ -1,16 +1,5 @@
-# flutter_application_7
-
-A new Flutter project.
-
-## Getting Started
-
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+# AS-08-App-TO DO
+<img width="413" height="919" alt="image" src="https://github.com/user-attachments/assets/c06a5a60-4859-4a79-a233-b6b6f2f90eec" />
+<img width="413" height="919" alt="image" src="https://github.com/user-attachments/assets/80df8136-952f-4f35-98f6-4a8bdb5d942b" />
+<img width="412" height="921" alt="image" src="https://github.com/user-attachments/assets/2bf1938b-7a29-48b1-be80-469bbe225a82" />
+<img width="413" height="917" alt="image" src="https://github.com/user-attachments/assets/cc7036fc-962c-4a16-8a1b-94528886d457" />
